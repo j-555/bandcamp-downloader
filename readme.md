@@ -27,6 +27,8 @@ optional, built with gpui.
 
 run `tools\bandcamp-gui\target\release\bandcamp-gui.exe`, with `bandcamp-dl.exe` next to it.
 
+![gui previewing an album](gui.png)
+
 paste a link (or type it and hit enter), check the track list, hit download. paste several
 at once to queue them. pick discography for a whole artist.
 

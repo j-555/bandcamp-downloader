@@ -126,18 +126,15 @@ filenames also take `{tracknum}` and `{title}`.
 
 ## memory
 
-idle, median of three launches on one pc, six seconds after start:
+ran both apps side by side on this pc:
 
-| | working set | private bytes |
+| | idle | in use |
 | --- | ---: | ---: |
-| [original c# app, v1.5.2][original] | 259.6 MiB | 147.2 MiB |
-| this gui | 53.4 MiB | 52.1 MiB |
+| [original c# app, v1.5.2][original] | 124 MiB | 144 MiB |
+| this gui | 14 MiB | 24 MiB |
 
-that's 79% less working set and 65% fewer private bytes. don't add the columns, they overlap.
-
-the c# app was the official windows release (its third run read 261.4 / 142.4 after a
-minute). both used their default window sizes. drivers and launch order move these numbers,
-and a cold first launch can read higher, so 53 isn't a ceiling.
+that's about 89% less at idle and 83% less in use. drivers, launch order and window size
+move these numbers, and a cold first launch can read higher.
 
 [original]: https://github.com/Otiel/BandcampDownloader/releases/tag/v1.5.2
 

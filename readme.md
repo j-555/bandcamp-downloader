@@ -27,6 +27,11 @@ optional, built with gpui.
 
 run `tools\bandcamp-gui\target\release\bandcamp-gui.exe`, with `bandcamp-dl.exe` next to it.
 
+from a release download: unzip, then double-click `bandcamp-gui.exe` (keep `bandcamp-dl.exe`
+beside it). no install or admin rights needed, just a folder the app can write to, since
+settings are saved beside the exe. the exes are unsigned, so windows smartscreen may warn on
+first launch: click "more info", then "run anyway".
+
 ![gui previewing an album](images/gui.png)
 
 ![gui queue in dark mode](images/gui-dark.png)

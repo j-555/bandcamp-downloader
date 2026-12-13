@@ -1,0 +1,24 @@
+[package]
+name = "bandcamp-gui"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+gpui = { package = "gpui-pre", version = "=0.3.16", default-features = false, features = [
+    "windows-manifest",
+] }
+gpui_platform = { package = "gpui-pre-platform", version = "=0.3.16", default-features = false }
+gpui-component = { version = "=0.13.0", optional = true }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+[profile.dev]
+debug = 0
+
+[[example]]
+name = "component"
+required-features = ["gpui-component"]

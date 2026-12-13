@@ -1,0 +1,13 @@
+[package]
+name = "bandcamp-dl"
+version = "0.1.0"
+edition = "2021"
+description = "Download publicly streamable Bandcamp tracks, albums and artwork on Windows"
+license = "MIT"
+readme = "readme.md"
+publish = false
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1

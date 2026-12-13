@@ -1,0 +1,16 @@
+/target/
+/build/
+/music/
+/downloads/
+/bandcamp-dl.json
+/bandcamp-gui.settings
+/urls.txt
+*.exe
+*.pdb
+*.obj
+*.mp3
+*.part
+.dl-*
+*.settings.tmp
+*.log
+__pycache__/
